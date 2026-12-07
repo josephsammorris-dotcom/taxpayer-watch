@@ -282,6 +282,46 @@
         { "type": "nurseSalary", "count": 966 },
         { "type": "tempAccommodation", "count": 1452 }
       ]
+    },
+    {
+      "id": "bcp-council-overspend-warning",
+      "title": "BCP Council hit with a formal auditor warning after its overspend passes £30m",
+      "department": "Bournemouth, Christchurch and Poole (BCP) Council",
+      "level": "council",
+      "amount": 31700000,
+      "amountLabel": "£31.7m",
+      "period": "2026/27, quarter-two forecast",
+      "dateReported": "2026-12-04",
+      "absurdityScore": 5,
+      "absurdityLabel": "Gap closed 'on paper' — not, in the council's own words, 'in the bank'",
+      "commentary": "External auditors issued BCP Council with a formal statutory recommendation demanding urgent action after its day-to-day budget for 2026/27 was forecast to overspend by £31.7m. Separately, the council's projected funding gap for 2027/28 has been brought down from £38.2m to £14.9m, but only via £33.5m of savings, efficiencies and extra fee income that aren't guaranteed. The council's own Cabinet Member for Finance, Cllr Mike Cox, acknowledged that \"proposed savings, funding changes and revised forecasts have narrowed the gap on paper – not put money in the bank.\" The authority is warning it may need Exceptional Financial Support from central government if the savings don't materialise.",
+      "sourceName": "Dorset Eye",
+      "sourceUrl": "https://dorseteye.com/bcp-council-faces-mounting-financial-crisis-as-auditors-demand-urgent-action/",
+      "equivalences": [
+        { "type": "homes", "count": 131 },
+        { "type": "nurseSalary", "count": 988 },
+        { "type": "tempAccommodation", "count": 1485 }
+      ]
+    },
+    {
+      "id": "mod-defence-plan-savings-credibility-gap",
+      "title": "MoD's £298bn defence plan leans on £10.7bn of savings it can only prove a quarter of",
+      "department": "Ministry of Defence",
+      "level": "central",
+      "amount": 10700000000,
+      "amountLabel": "£10.7bn claimed",
+      "period": "savings target to 2029-30",
+      "dateReported": "2026-11-25",
+      "absurdityScore": 6,
+      "absurdityLabel": "Claims £10.7bn of savings, has mature plans for £2.4bn",
+      "commentary": "The National Audit Office's review of the MoD's new Defence Investment Plan found the department's own bottom-up review put existing programme costs at £28.8bn more than its budget to 2029-30 — a gap it had estimated at just £1.4bn eighteen months earlier. HM Treasury closed most of it with an extra £11.6bn in cash plus other measures, leaving a £1.2bn residual shortfall. To help close the rest, the MoD is relying on £10.7bn of efficiency savings by 2029-30, but the NAO found mature, costed delivery plans exist for only £2.4bn of that figure, with the remainder resting on savings the department has yet to show how it will achieve.",
+      "sourceName": "National Audit Office",
+      "sourceUrl": "https://www.nao.org.uk/press-releases/298bn-defence-plan-lays-foundations-for-sdr-delivery-but-cost-pressures-remain/",
+      "equivalences": [
+        { "type": "homes", "count": 44215 },
+        { "type": "nurseSalary", "count": 333614 },
+        { "type": "gdpFiji", "count": null }
+      ]
     }
   ]
 }
