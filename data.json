@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-03",
+  "lastUpdated": "2026-12-07",
   "benchmarks": {
     "note": "Comparison figures used to translate spending into everyday terms. Each is sourced and approximate — a guide to scale, not a precise equivalence.",
     "homes": { "value": 242000, "label": "to build one new home", "sourceName": "Inside Housing / Home Builders Federation", "sourceUrl": "https://insidehousing.co.uk/news/average-cost-of-building-a-home-to-hit-250000-with-new-building-safety-and-green-requirements-88723" },
@@ -241,6 +241,26 @@
         { "type": "homes", "count": 7 },
         { "type": "nurseSalary", "count": 56 },
         { "type": "teacherSalary", "count": 53 }
+      ]
+    },
+    {
+      "id": "gcre-rail-testing-centre-wales",
+      "title": "£77.4m spent on a Welsh rail testing centre that never laid a track before being scrapped",
+      "department": "Welsh Government / UK Government (Department for Transport) / Innovate UK",
+      "level": "central",
+      "amount": 77400000,
+      "amountLabel": "£77.4m",
+      "period": "cumulative public funding to Dec 2026",
+      "dateReported": "2026-12-03",
+      "absurdityScore": 8,
+      "absurdityLabel": "No construction, no private investor, no rail line — just a write-off",
+      "commentary": "The Global Centre of Rail Excellence, planned for the former Nant Helen opencast mine in the Dulais Valley, South Wales, was pitched as a \"world class\" rail innovation site with a 7km high-speed test track and 1,100 jobs. The Welsh Government (£50m), UK Government (£20m) and Innovate UK (£7.4m) had put in £77.4m between them when ministers suspended further investment in December 2026, after the project failed to attract any private backers and construction had still not started. The Economy Minister said full public funding was \"simply not affordable.\" The site is now being lined up for an energy park and data centre instead.",
+      "sourceName": "ITV News Wales",
+      "sourceUrl": "https://www.itv.com/news/wales/2026-12-03/world-class-railway-testing-centre-scrapped-despite-70m-of-taxpayers-money",
+      "equivalences": [
+        { "type": "homes", "count": 320 },
+        { "type": "nurseSalary", "count": 2413 },
+        { "type": "tempAccommodation", "count": 3625 }
       ]
     },
     {
