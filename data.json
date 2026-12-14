@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-14",
   "benchmarks": {
     "note": "Comparison figures used to translate spending into everyday terms. Each is sourced and approximate — a guide to scale, not a precise equivalence.",
     "homes": { "value": 242000, "label": "to build one new home", "sourceName": "Inside Housing / Home Builders Federation", "sourceUrl": "https://insidehousing.co.uk/news/average-cost-of-building-a-home-to-hit-250000-with-new-building-safety-and-green-requirements-88723" },
@@ -321,6 +321,46 @@
         { "type": "homes", "count": 44215 },
         { "type": "nurseSalary", "count": 333614 },
         { "type": "gdpFiji", "count": null }
+      ]
+    },
+    {
+      "id": "lgr-reorganisation-spend-41m",
+      "title": "Councils have spent at least £41m preparing for a council shake-up now stalled in 13 areas",
+      "department": "Councils across England (local government reorganisation)",
+      "level": "council",
+      "amount": 41000000,
+      "amountLabel": "£41m+",
+      "period": "cumulative to Dec 2026",
+      "dateReported": "2026-12-09",
+      "absurdityScore": 7,
+      "absurdityLabel": "£5.9m of it already spent on a plan that's since been scrapped",
+      "commentary": "A BBC Freedom of Information investigation, sent to 192 councils in England (184 responded), found they have spent at least £41m on consultants, legal fees and staff for the government's local government reorganisation — merging two-tier county and district councils into single unitary authorities. Norfolk, Devon and Oxfordshire county councils each spent over £1m on consultancy alone. Essex councils spent more than £5.9m preparing plans to replace 15 councils with five authorities — plans the government has since withdrawn, along with proposals in 12 other areas, after legal challenges. Essex County Council leader Peter Harris called the spending \"completely barmy.\" Councils say the real cost is higher still, since staff time and delayed contracts aren't counted.",
+      "sourceName": "BBC News, via The Brief",
+      "sourceUrl": "https://www.thebrief.news/en/standard/article/51740/english-councils-have-spent-at-least-41m-on-reorganisation-bbc-finds",
+      "equivalences": [
+        { "type": "homes", "count": 169 },
+        { "type": "nurseSalary", "count": 1278 },
+        { "type": "tempAccommodation", "count": 1920 }
+      ]
+    },
+    {
+      "id": "west-sussex-overspend-2026",
+      "title": "West Sussex County Council heading for a £34.3m overspend, reserves sliding below its own target",
+      "department": "West Sussex County Council",
+      "level": "council",
+      "amount": 34300000,
+      "amountLabel": "£34.3m",
+      "period": "2026/27, forecast as of end-September",
+      "dateReported": "2026-12-01",
+      "absurdityScore": 5,
+      "absurdityLabel": "Reserves falling below the 5% safety target for the fourth year running",
+      "commentary": "A report to West Sussex County Council's scrutiny committee on 30 November 2026 forecast a £34.3m overspend on the 2026/27 budget — up £9.8m since June — driven by rising demand, more complex cases and higher placement costs in children's and adults social care. Adult services has delivered only £5.5m of a required £12.9m in savings, with £7.4m more at risk; children's services has delivered £2.7m of £10.7m required. Covering the gap means drawing down reserves for a fourth consecutive year, leaving the general fund reserve at 2.7% of net budget against the council's own 5% target. Its director of finance called it \"an unsustainable position going forward.\"",
+      "sourceName": "Sussex Express (Local Democracy Reporting Service)",
+      "sourceUrl": "https://www.sussexexpress.co.uk/news/politics/council/west-sussex-council-faces-ps343m-overspend-with-reserves-set-to-take-another-hit-9384875",
+      "equivalences": [
+        { "type": "homes", "count": 142 },
+        { "type": "nurseSalary", "count": 1069 },
+        { "type": "tempAccommodation", "count": 1607 }
       ]
     }
   ]
