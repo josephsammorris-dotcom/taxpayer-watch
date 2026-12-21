@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14",
+  "lastUpdated": "2026-12-21",
   "benchmarks": {
     "note": "Comparison figures used to translate spending into everyday terms. Each is sourced and approximate — a guide to scale, not a precise equivalence.",
     "homes": { "value": 242000, "label": "to build one new home", "sourceName": "Inside Housing / Home Builders Federation", "sourceUrl": "https://insidehousing.co.uk/news/average-cost-of-building-a-home-to-hit-250000-with-new-building-safety-and-green-requirements-88723" },
@@ -361,6 +361,26 @@
         { "type": "homes", "count": 142 },
         { "type": "nurseSalary", "count": 1069 },
         { "type": "tempAccommodation", "count": 1607 }
+      ]
+    },
+    {
+      "id": "nhs-palantir-fdp-cost-triples",
+      "title": "NHS data platform contract with Palantir nearly triples to £570m",
+      "department": "NHS England / Department of Health and Social Care",
+      "level": "central",
+      "amount": 570000000,
+      "amountLabel": "£570m (forecast)",
+      "period": "contract to March 2029",
+      "dateReported": "2026-12-11",
+      "absurdityScore": 7,
+      "absurdityLabel": "Budget nearly tripled; uptake still lagging in many trusts",
+      "commentary": "NHS England's Federated Data Platform contract with Palantir was originally budgeted at £163m over five years to March 2029. The National Audit Office found the forecast cost has since risen to £570m — more than three times the original estimate — after ministers extended the contract by two years in November 2026. NHS England attributes the rise to faster-than-expected adoption, and forecast benefits across the programme have grown from £777m to £2.5bn, but delivery lags the spending: only £245m of benefits had actually materialised by March 2026 against £241m already spent, and uptake of some modules trails well behind plan — just 40 of an assumed 89 trusts were using the theatre-scheduling tool by June 2026. The revised £570m figure also excludes whatever it costs to exit the contract when it is re-procured in 2029.",
+      "sourceName": "National Audit Office",
+      "sourceUrl": "https://www.nao.org.uk/press-releases/nhs-makes-progress-on-integrating-digital-patient-records",
+      "equivalences": [
+        { "type": "homes", "count": 2355 },
+        { "type": "nurseSalary", "count": 17771 },
+        { "type": "tempAccommodation", "count": 26697 }
       ]
     }
   ]
